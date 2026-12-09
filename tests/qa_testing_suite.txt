@@ -1,0 +1,144 @@
+QA passed against http://factory:20454/
+
+
+🛡️ Starting Self-Healing Test Runner for: .jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts
+[16:25:04] [32mINFO[39m (123557): [36m[HealingRunner] Starting healing cycle for .jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts[39m
+    [35mmodule[39m: "runner"
+
+[egress] browser restricted to: <-loopback>,localhost,127.0.0.1,factory,hub
+[egress] hosts pinned: --host-resolver-rules=MAP localhost 127.0.0.1,MAP factory 172.21.0.3,MAP hub 172.21.0.6
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/app/node_modules/.bin/playwright",
+      "test",
+      ".jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/app/playwright.config.ts",
+    "rootDir": "/app",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/app/test-results/playwright",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/app",
+        "testIgnore": [],
+        "testMatch": [
+          "**/generated_test.spec.ts",
+          "**/spider_suite.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": ".jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts",
+      "file": ".jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Task Manager heading is visible on the initial page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 222,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:25:07.759Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "21d24e1171f9f2bd7f44-1e8900057432259db379",
+          "file": ".jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts",
+          "line": 3,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T16:25:07.162Z",
+    "duration": 1177.1390000000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
+[SECURITY] JWT_SECRET is not set — generated an ephemeral signing secret. Logins still work, but every session ends at the next restart, and tokens issued by any other process are rejected. Set JWT_SECRET to a long random value to fix both.
+
+
+## Tests
+- passed: .jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/generated_test.spec.ts › Task Manager heading is visible on the initial page (222ms)
+
+Run 39839484-fc4b-4524-8dda-9ab9250b1d7c | exit 0 | 8602ms | sandbox: host
+
+## Visual regression
+Visual regression: baselines_adopted — 1 baseline(s) adopted on this first run — nothing was compared yet
+- none
+Report: /app/.jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/visual-report.json
+
+## Design conformance
+Design conformance: ok — 1 page(s) match the design within 12.0%
+- none
+Feedback:
+- http://factory:20454/: lower-middle-centre: 16.7% of this area differs — same colours, so the difference is layout or content, not palette
+- http://factory:20454/: Within tolerance: 1.8% of pixels differ at 512px wide, and the page height is 1.08x the frame.
+Report: /app/.jobs/6f5ead86-1b1d-4792-bd80-f53459a16bd4/design-report.json
