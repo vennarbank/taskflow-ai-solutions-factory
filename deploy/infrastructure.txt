@@ -1,0 +1,7 @@
+Delivery: packaged_local (set DELIVERY_REMOTE to push a branch; PR creation is a follow-up)
+Conformance: NON-CONFORMANT (gates not green: review_ok, security_ok, dependencies_ok, all_stages_verified; gates={'build_passed': True, 'review_ok': False, 'qa_ok': True, 'coverage_ok': True, 'keploy_ok': True, 'security_ok': False, 'stack_ok': True, 'dependencies_ok': False, 'all_stages_verified': False, 'no_malicious_patterns': True, 'tests_not_silenced': True, 'safety_guards_intact(advisory)': True, 'no_blocking_debt': True, 'issues_complete(advisory)': True, 'artifact_scored': True, 'artifact_above_threshold(advisory)': True, 'requirements_traced(advisory)': False})
+Committed: True
+Artifacts: 17344 files (hashed in BOM)
+LLM: ~1929703 tokens, ~$0.51944 (est, every replica); 206 calls in this process
+BOM: /app/workspace/workspace_job-f279d5b3/bom.json
+Archive: /app/workspace/workspace_job-f279d5b3/job-f279d5b3_deliverable.zip
